@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+application-local.*
+
+# Personal
+CLAUDE.local.md
+.claude/settings.local.json
+/private/
+/strategies-local/
+/data/
+
+# Build
+build/
+out/
+.gradle/
+node_modules/
+dist/
+coverage/
+*.log
+
+# IDE and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Agent tooling (local state, logs, downloaded tools, worktrees)
+.worktrees/
+.claude/hooks/state/
+.claude/*.log
+.claude/hooks/lib/*.jar
+
+# Frontend test and build output
+*.tsbuildinfo
+frontend/playwright-report/
+frontend/test-results/
